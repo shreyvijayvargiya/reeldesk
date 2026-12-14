@@ -1,0 +1,33 @@
+{
+  "id": "34-hyperframes-ai-agent-video-editor",
+  "order": 1,
+  "channel": "ihatereading",
+  "platform": "instagram",
+  "type": "reel",
+  "title": "HyperFrames: your AI agent can now edit videos",
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "caption_file": "caption.txt",
+  "hashtags": [
+    "#opensource",
+    "#aiagents",
+    "#claudecode",
+    "#webdev",
+    "#videoediting",
+    "#github",
+    "#developers",
+    "#ihatereading"
+  ],
+  "comment_keyword": "VIDEO",
+  "source_link": "https://github.com/heygen-com/hyperframes",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration_sec": 39.6,
+  "series": "Builders Drop (Commit Log theme)",
+  "status": "ready",
+  "scheduled_at": null,
+  "posted_at": null,
+  "ig_media_id": null,
+  "created_at": "2026-12-14"
+}

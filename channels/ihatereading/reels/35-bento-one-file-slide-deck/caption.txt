@@ -1,0 +1,15 @@
+A whole slide deck app in one file under 1 MB 🍱
+
+Bento packs the editor, viewer and presenter into a single HTML file:
+📦 About 560 KB according to the README
+🚫 No installer, no account, no network needed
+🌐 Send the file, open it in a browser, and present
+📄 Docs and Sheets are on the roadmap
+⭐ MIT licensed, about 5.8K GitHub stars
+
+Would you swap your slides app for one file? 👇
+💬 Comment "BENTO" and we'll DM you the link.
+
+Follow for more, and see you in the next one.
+
+#opensource #presentations #javascript #webdev #productivity #github #developers #ihatereading

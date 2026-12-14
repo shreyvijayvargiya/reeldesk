@@ -1,0 +1,39 @@
+{
+  "id": "ihatereading",
+  "name": "ihatereading.in",
+  "platform": "instagram",
+  "handle": "@ihatereading.in",
+  "url": "https://www.instagram.com/ihatereading.in/",
+  "reels": [
+    {
+      "id": "34-hyperframes-ai-agent-video-editor",
+      "title": "HyperFrames: your AI agent can now edit videos",
+      "status": "ready",
+      "path": "reels/34-hyperframes-ai-agent-video-editor"
+    },
+    {
+      "id": "35-bento-one-file-slide-deck",
+      "title": "Bento: a whole slide deck app in one file",
+      "status": "ready",
+      "path": "reels/35-bento-one-file-slide-deck"
+    },
+    {
+      "id": "36-ds4-antirez-local-deepseek",
+      "title": "ds4: the creator of Redis built a local DeepSeek engine",
+      "status": "ready",
+      "path": "reels/36-ds4-antirez-local-deepseek"
+    },
+    {
+      "id": "37-rea-reverse-engineer-anything",
+      "title": "REA: 499K stars to reverse engineer software",
+      "status": "ready",
+      "path": "reels/37-rea-reverse-engineer-anything"
+    },
+    {
+      "id": "38-context-mode-agent-context",
+      "title": "Context Mode: your agent is wasting context",
+      "status": "ready",
+      "path": "reels/38-context-mode-agent-context"
+    }
+  ]
+}
