@@ -1,0 +1,29 @@
+{
+  "id": "ihatereading/34-hyperframes-ai-agent-video-editor",
+  "channel": "ihatereading",
+  "slug": "34-hyperframes-ai-agent-video-editor",
+  "title": "HyperFrames: your AI agent can now edit videos",
+  "caption": "This video was made with HTML. Now your AI agent can make videos the same way 🎬\n\nHeyGen open-sourced HyperFrames:\n🧩 You write a video as an HTML page, and it renders to MP4, MOV or WebM\n🤖 One command adds it to Claude Code or Codex as agent skills: `npx skills add heygen-com/hyperframes`\n⚡ Render with `npx hyperframes render my-video.html --output my-video.mp4`\n⭐ Apache 2.0 licensed, 100K+ GitHub stars\n\nWould you let an agent edit your videos? 👇\n💬 Comment \"VIDEO\" and we'll DM you the link.\n\nFollow for more, and see you in the next one.",
+  "hashtags": [
+    "opensource",
+    "aiagents",
+    "claudecode",
+    "webdev",
+    "videoediting",
+    "github",
+    "developers",
+    "ihatereading"
+  ],
+  "video": "video.mp4",
+  "banner": "banner.jpg",
+  "status": "ready",
+  "source": "local",
+  "meta": {
+    "order": 1,
+    "comment_keyword": "VIDEO",
+    "source_link": "https://github.com/heygen-com/hyperframes",
+    "series": "Builders Drop (Commit Log theme)",
+    "duration_sec": 39.6
+  },
+  "createdAt": "2026-12-14T09:01:00Z"
+}

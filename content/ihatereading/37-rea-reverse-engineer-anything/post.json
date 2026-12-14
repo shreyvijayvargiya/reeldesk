@@ -1,0 +1,29 @@
+{
+  "id": "ihatereading/37-rea-reverse-engineer-anything",
+  "channel": "ihatereading",
+  "slug": "37-rea-reverse-engineer-anything",
+  "title": "REA: 499K stars to reverse engineer software",
+  "caption": "499K GitHub stars for a tool that reverse engineers software 🔍\n\nREA (Reverse Engineer Anything) is one MCP that lets your AI agent work out how an app works, from what's on screen down to machine code:\n🤖 Works with 14 agents and editors, including Claude Code, Codex and Cursor\n⭐ MIT licensed, about 499K stars in eight months\n\n⚠️ Use it legally and responsibly, only on your own software or where you have permission. Install it only from official sources: github.com/morluto/rea, rea.tools, or the `rea-agents` npm package. Watch out for lookalike repos.\n\nWhat would you want to understand first? 👇\n💬 Comment \"REA\" and we'll DM you the link.\n\nFollow for more, and see you in the next one.",
+  "hashtags": [
+    "reverseengineering",
+    "mcp",
+    "aiagents",
+    "cybersecurity",
+    "opensource",
+    "claudecode",
+    "developers",
+    "ihatereading"
+  ],
+  "video": "video.mp4",
+  "banner": "banner.jpg",
+  "status": "ready",
+  "source": "local",
+  "meta": {
+    "order": 4,
+    "comment_keyword": "REA",
+    "source_link": "https://github.com/morluto/rea",
+    "series": "Builders Drop (Commit Log theme)",
+    "duration_sec": 45.1
+  },
+  "createdAt": "2026-12-14T09:04:00Z"
+}

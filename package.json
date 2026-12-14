@@ -1,0 +1,39 @@
+{
+  "name": "reeldesk",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Open-source, local-first Instagram posting CRM for Claude Code creators. No database, no auth, one posting API, an MCP server.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Shrey Vijayvargiya (https://ihatereading.in)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shreyvijayvargiya/reeldesk"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "setup": "npm install && npm install --prefix web",
+    "dev": "concurrently -k -n api,web -c cyan,magenta \"npm:dev:server\" \"npm:dev:web\"",
+    "dev:server": "tsx watch server/index.ts",
+    "dev:web": "npm run dev --prefix web",
+    "mcp": "tsx mcp/server.ts",
+    "build": "npm run build --prefix web",
+    "start": "tsx server/index.ts",
+    "typecheck": "tsc -p . && npm run typecheck --prefix web",
+    "test:e2e": "node tests/e2e.mjs"
+  },
+  "dependencies": {
+    "@hono/node-server": "^2.1.12",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "hono": "^5.0.3",
+    "tsx": "^4.23.16",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "concurrently": "^10.1.0",
+    "typescript": "^7.0.2"
+  }
+}

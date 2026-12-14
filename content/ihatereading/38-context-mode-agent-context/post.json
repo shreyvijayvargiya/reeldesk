@@ -1,0 +1,29 @@
+{
+  "id": "ihatereading/38-context-mode-agent-context",
+  "channel": "ihatereading",
+  "slug": "38-context-mode-agent-context",
+  "title": "Context Mode: your agent is wasting context",
+  "caption": "Your coding agent is wasting its context window on tool output 🧹\n\nContext Mode is a free, local plugin that keeps tool output out of the context window:\n📦 Large outputs go into a sandbox, and your agent searches them with SQLite FTS5\n📉 The project's own example: 600 tests, 1 failing, 17.0 KB of output folded to 1.2 KB\n🔢 The project claims 99% fewer bytes in context\n🤖 Works with Claude Code, Codex, Gemini CLI, Copilot CLI and more\n🔒 Zero telemetry, about 40K GitHub stars\n\nHow do you keep your agent's context clean? 👇\n💬 Comment \"CONTEXT\" and we'll DM you the link.\n\nFollow for more, and see you in the next one.",
+  "hashtags": [
+    "claudecode",
+    "aiagents",
+    "contextengineering",
+    "opensource",
+    "devtools",
+    "llm",
+    "developers",
+    "ihatereading"
+  ],
+  "video": "video.mp4",
+  "banner": "banner.jpg",
+  "status": "ready",
+  "source": "local",
+  "meta": {
+    "order": 5,
+    "comment_keyword": "CONTEXT",
+    "source_link": "https://github.com/mksglu/context-mode",
+    "series": "Builders Drop (Commit Log theme)",
+    "duration_sec": 48.0
+  },
+  "createdAt": "2026-12-14T09:05:00Z"
+}

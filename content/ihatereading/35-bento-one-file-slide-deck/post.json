@@ -1,0 +1,29 @@
+{
+  "id": "ihatereading/35-bento-one-file-slide-deck",
+  "channel": "ihatereading",
+  "slug": "35-bento-one-file-slide-deck",
+  "title": "Bento: a whole slide deck app in one file",
+  "caption": "A whole slide deck app in one file under 1 MB 🍱\n\nBento packs the editor, viewer and presenter into a single HTML file:\n📦 About 560 KB according to the README\n🚫 No installer, no account, no network needed\n🌐 Send the file, open it in a browser, and present\n📄 Docs and Sheets are on the roadmap\n⭐ MIT licensed, about 5.8K GitHub stars\n\nWould you swap your slides app for one file? 👇\n💬 Comment \"BENTO\" and we'll DM you the link.\n\nFollow for more, and see you in the next one.",
+  "hashtags": [
+    "opensource",
+    "presentations",
+    "javascript",
+    "webdev",
+    "productivity",
+    "github",
+    "developers",
+    "ihatereading"
+  ],
+  "video": "video.mp4",
+  "banner": "banner.jpg",
+  "status": "ready",
+  "source": "local",
+  "meta": {
+    "order": 2,
+    "comment_keyword": "BENTO",
+    "source_link": "https://github.com/nyblnet/bento",
+    "series": "Builders Drop (Commit Log theme)",
+    "duration_sec": 42.1
+  },
+  "createdAt": "2026-12-14T09:02:00Z"
+}

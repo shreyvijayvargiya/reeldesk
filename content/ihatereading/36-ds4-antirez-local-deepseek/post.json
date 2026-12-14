@@ -1,0 +1,29 @@
+{
+  "id": "ihatereading/36-ds4-antirez-local-deepseek",
+  "channel": "ihatereading",
+  "slug": "36-ds4-antirez-local-deepseek",
+  "title": "ds4: the creator of Redis built a local DeepSeek engine",
+  "caption": "The creator of Redis built an engine that runs DeepSeek on your own machine 🖥️\n\nSalvatore \"antirez\" Sanfilippo released ds4 (\"DwarfStar 4\"):\n🧠 Local inference engine for DeepSeek V4 Flash\n💾 Built for machines with 96 or 128 GB of memory (PRO targets 512 GB machines)\n⚙️ Runs on Metal, CUDA and ROCm\n📚 Up to 1M tokens of context, with a compressed KV cache\n🔌 Includes an OpenAI-compatible server\n⭐ MIT licensed, written in C, 24K+ GitHub stars\n\nWould you run a frontier model locally? 👇\n💬 Comment \"LOCAL\" and we'll DM you the link.\n\nFollow for more, and see you in the next one.",
+  "hashtags": [
+    "localllm",
+    "deepseek",
+    "opensource",
+    "redis",
+    "llm",
+    "ai",
+    "developers",
+    "ihatereading"
+  ],
+  "video": "video.mp4",
+  "banner": "banner.jpg",
+  "status": "ready",
+  "source": "local",
+  "meta": {
+    "order": 3,
+    "comment_keyword": "LOCAL",
+    "source_link": "https://github.com/antirez/ds4",
+    "series": "Builders Drop (Commit Log theme)",
+    "duration_sec": 41.4
+  },
+  "createdAt": "2026-12-14T09:03:00Z"
+}
